@@ -1,0 +1,15 @@
+# Dataset
+AIML Dataset.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# IDE / environment
+.env
+.vscode/
+*.egg-info/
